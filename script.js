@@ -49,7 +49,7 @@ const guestList = [
     { code: "JR-036", name: "Lolly", seats: 1 },
     { code: "JR-037", name: "Teresa", seats: 1 },
     { code: "JR-038", name: "Reuben & Cookie", seats: 2 },
-    { code: "JR-039", name: "Shannon & Theo", seats: 1 },
+    { code: "JR-039", name: "Shannon & Theo", seats: 2 },
     { code: "JR-040", name: "Shante", seats: 1 },
     { code: "JR-041", name: "Myrin & Romona", seats: 2 },
     { code: "JR-042", name: "Rishan & Claudine", seats: 2 },
@@ -77,7 +77,7 @@ const guestList = [
     { code: "JR-066", name: "Joanne & Jermaine", seats: 2 },
     { code: "JR-067", name: "Vidaal", seats: 2 },
     { code: "JR-068", name: "Jerome", seats: 1 },
-    { code: "JR-069", name: "Sheryli and Simone", seats: 2 },
+    { code: "JR-069", name: "Nadia", seats: 2 },
     { code: "JR-070", name: "Natasha", seats: 1 },
     { code: "JR-071", name: "Mikayla", seats: 1 },
     { code: "JR-072", name: "Ethan & Neo", seats: 2 }
