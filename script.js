@@ -82,7 +82,8 @@ const guestList = [
     { code: "JR-071", name: "Mikayla", seats: 1 },
     { code: "JR-072", name: "Ethan & Neo", seats: 2 },
     { code: "JR-073", name: "Uvesh & +1", seats: 2 },
-    { code: "JR-074", name: "Aunt Pat & Uncle Rajin ", seats: 2 }
+    { code: "JR-074", name: "Aunt Pat & Uncle Rajin", seats: 2 },
+    { code: "JR-075", name: "Uncle Raven & Aunty Shelina", seats: 2 }
 ];
  
 
